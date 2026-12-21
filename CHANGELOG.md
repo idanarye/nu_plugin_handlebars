@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/idanarye/nu_plugin_handlebars/compare/v0.4.0...v0.5.0) (2026-12-21)
+
+
+### Features
+
+* Upgrade Nu version to 0.118 ([97453df](https://github.com/idanarye/nu_plugin_handlebars/commit/97453dfc679c7fd3f5f4d4f03b3b52b478f5d085))
+
 ## [0.4.0](https://github.com/idanarye/nu_plugin_handlebars/compare/v0.3.0...v0.4.0) (2026-11-10)
 
 
